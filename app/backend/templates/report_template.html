@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @page {
+            margin: 1cm;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 10pt;
+            color: #333;
+            line-height: 1.4;
+        }
+        h1 {
+            color: #1a5f7a;
+            font-size: 24pt;
+            border-bottom: 2px solid #1a5f7a;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #1a5f7a;
+            font-size: 16pt;
+            border-left: 5px solid #1a5f7a;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+        .summary-box {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        .value {
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th {
+            background-color: #1a5f7a;
+            color: white;
+            text-align: left;
+            padding: 8px;
+            font-size: 9pt;
+        }
+        td {
+            border-bottom: 1px solid #dee2e6;
+            padding: 8px;
+            font-size: 8.5pt;
+        }
+        .negative {
+            color: #d9534f;
+        }
+        .positive {
+            color: #5cb85c;
+        }
+        .blocked {
+            background-color: #fff3cd;
+            font-style: italic;
+        }
+        .footer {
+            margin-top: 50px;
+            font-size: 8pt;
+            color: #777;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Informe Fiscal DeGiro</h1>
+    <p><strong>Año Fiscal:</strong> {{ year }}</p>
+    <p><strong>Generado el:</strong> {{ generation_date }}</p>
+
+    <div class="summary-box">
+        <h2>Resumen Informativo (Modelo 100)</h2>
+        <p>Los siguientes valores deben ser revisados antes de trasladarlos al borrador de la AEAT.</p>
+        <div class="summary-item">
+            <span>Ganancia Total Realizada:</span>
+            <span class="value {{ 'positive' if total_gain > 0 else 'negative' }}">{{ "%.2f"|format(total_gain) }} €</span>
+        </div>
+        <div class="summary-item">
+            <span>Pérdidas Imputables:</span>
+            <span class="value negative">{{ "%.2f"|format(total_loss_imputable) }} €</span>
+        </div>
+        <div class="summary-item">
+            <span>Pérdidas Bloqueadas (Regla 2 meses):</span>
+            <span class="value negative">{{ "%.2f"|format(total_loss_blocked) }} €</span>
+        </div>
+        <div class="summary-item">
+            <span>Dividendos Brutos:</span>
+            <span class="value">{{ "%.2f"|format(total_dividends_gross) }} €</span>
+        </div>
+        <div class="summary-item">
+            <span>Retenciones en Origen:</span>
+            <span class="value">{{ "%.2f"|format(total_withholding) }} €</span>
+        </div>
+    </div>
+
+    <h2>Ventas Realizadas (Agrupadas por ISIN - Modelo 100)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ISIN</th>
+                <th>Producto</th>
+                <th>Ganancia (€)</th>
+                <th>Pérdida si puede imputarse (€)</th>
+                <th>Pérdida desbloqueada otros años (€)</th>
+                <th>Pérdida regla 2 meses (€)</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for sale in sales %}
+            <tr>
+                <td>{{ sale.isin }}</td>
+                <td><small>{{ sale.product }}</small></td>
+                <td class="positive">{{ "%.2f"|format(sale.gain) if sale.gain > 0 else "0.00" }}</td>
+                <td class="negative">{{ "%.2f"|format(sale.loss_imputable) if sale.loss_imputable < 0 else "0.00" }}</td>
+                <td class="negative">{{ "%.2f"|format(sale.loss_unblocked) if sale.loss_unblocked < 0 else "0.00" }}</td>
+                <td class="negative blocked">{{ "%.2f"|format(sale.loss_blocked) if sale.loss_blocked < 0 else "0.00" }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h2>Dividendos y Retenciones</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Fecha</th>
+                <th>ISIN / Producto</th>
+                <th>Bruto (€)</th>
+                <th>Retención (€)</th>
+                <th>Neto (€)</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for div in dividends %}
+            <tr>
+                <td>{{ div.date.strftime('%d/%m/%Y') }}</td>
+                <td>{{ div.isin }}<br><small>{{ div.product }}</small></td>
+                <td>{{ "%.2f"|format(div.gross_eur) }}</td>
+                <td>{{ "%.2f"|format(div.withholding_origin_eur) }}</td>
+                <td class="value">{{ "%.2f"|format(div.net_eur) }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="footer">
+        Este informe es de carácter informativo y no constituye asesoramiento legal o fiscal.
+        Basado en los cálculos automáticos del motor DeGiro Fiscal App.
+    </div>
+</body>
+</html>

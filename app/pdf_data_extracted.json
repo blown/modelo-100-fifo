@@ -1,0 +1,344 @@
+[
+  {
+    "year": 2025,
+    "isin": "ES0105223004",
+    "product": "GESTAMP AUTOMOCION SA",
+    "gain": 18003.0,
+    "loss_imputable": -14008.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -5098.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0105563003",
+    "product": "CORPORACION ACCIONA ENERGIAS RENOVABLES SA",
+    "gain": 2100.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0109427734",
+    "product": "ATRESMEDIA",
+    "gain": 17480.0,
+    "loss_imputable": -5153.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -9915.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0113211835",
+    "product": "BANCO BILBAO VIZCAYA ARGENTARIA SA",
+    "gain": 1280.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0113679I37",
+    "product": "BANKINTER SA",
+    "gain": 1550.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0113860A34",
+    "product": "BANCO DE SABADELL SA",
+    "gain": 31326.0,
+    "loss_imputable": -8570.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0118594417",
+    "product": "INDRA SISTEMAS SA",
+    "gain": 6677.0,
+    "loss_imputable": -2010.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -5382.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0124244E34",
+    "product": "MAPFRE SA",
+    "gain": 3820.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0129743318",
+    "product": "ELECNOR SA",
+    "gain": 1600.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0132105018",
+    "product": "ACERINOX SA",
+    "gain": 14730.0,
+    "loss_imputable": -3010.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0132945017",
+    "product": "TUBACEX SA",
+    "gain": 19166.0,
+    "loss_imputable": -15155.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -17791.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0137650018",
+    "product": "FLUIDRA SA",
+    "gain": 6667.0,
+    "loss_imputable": -3067.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0140609019",
+    "product": "CAIXABANK SA",
+    "gain": 5927.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0144580Y14",
+    "product": "IBERDROLA SA",
+    "gain": 4605.0,
+    "loss_imputable": -2441.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0171996087",
+    "product": "GRIFOLS SA CLASS A",
+    "gain": 0.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -14774.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0173516115",
+    "product": "REPSOL SA",
+    "gain": 6440.0,
+    "loss_imputable": -3640.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0177542018",
+    "product": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP SA",
+    "gain": 5850.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0178430E18",
+    "product": "TELEFONICA SA",
+    "gain": 4229.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -96028.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0180907000",
+    "product": "UNICAJA BANCO SA",
+    "gain": 22619.0,
+    "loss_imputable": -2959.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "ES0182870214",
+    "product": "SACYR SA",
+    "gain": 18317.0,
+    "loss_imputable": -3877.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "FR0000120271",
+    "product": "TOTALENERGIES SE",
+    "gain": 495.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2025,
+    "isin": "US00123Q1040",
+    "product": "AGNC INVESTMENT CORP",
+    "gain": 0.0,
+    "loss_imputable": -873.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0105122024",
+    "product": "METROVACESA SA",
+    "gain": 19110.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0105223004",
+    "product": "GESTAMP AUTOMOCION SA",
+    "gain": 36068.0,
+    "loss_imputable": -3046.0,
+    "loss_unblocked": -3046.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0105563003",
+    "product": "CORPORACION ACCIONA ENERGIAS RENOVABLES SA",
+    "gain": 8245.0,
+    "loss_imputable": -8540.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -210.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0109427734",
+    "product": "ATRESMEDIA",
+    "gain": 11523.0,
+    "loss_imputable": -9624.0,
+    "loss_unblocked": -9624.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0113860A34",
+    "product": "BANCO DE SABADELL SA",
+    "gain": 18095.0,
+    "loss_imputable": -6859.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0118594417",
+    "product": "INDRA SISTEMAS SA",
+    "gain": 23215.0,
+    "loss_imputable": -4732.0,
+    "loss_unblocked": -4732.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0124244E34",
+    "product": "MAPFRE SA",
+    "gain": 1810.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0132105018",
+    "product": "ACERINOX SA",
+    "gain": 5972.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0132945017",
+    "product": "TUBACEX SA",
+    "gain": 5412.0,
+    "loss_imputable": -27430.0,
+    "loss_unblocked": -17581.0,
+    "loss_blocked": -1109.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0140609019",
+    "product": "CAIXABANK SA",
+    "gain": 1364.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0171996087",
+    "product": "GRIFOLS SA CLASS A",
+    "gain": 316.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -5390.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0173516115",
+    "product": "REPSOL SA",
+    "gain": 12657.0,
+    "loss_imputable": 0.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0177542018",
+    "product": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP SA",
+    "gain": 8981.0,
+    "loss_imputable": -5135.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0178430E18",
+    "product": "TELEFONICA SA",
+    "gain": 6238.0,
+    "loss_imputable": -129670.0,
+    "loss_unblocked": -95653.0,
+    "loss_blocked": 0.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0180907000",
+    "product": "UNICAJA BANCO SA",
+    "gain": 154.0,
+    "loss_imputable": -607.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": -9783.0
+  },
+  {
+    "year": 2026,
+    "isin": "ES0182870214",
+    "product": "SACYR SA",
+    "gain": 5646.0,
+    "loss_imputable": -2545.0,
+    "loss_unblocked": 0.0,
+    "loss_blocked": 0.0
+  }
+]
